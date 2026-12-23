@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню | Coffee-House</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+    <div class="logo">Coffee-House</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+    </nav>
+</header>
+<section class="menu-banner">
+    <div class="menu-banner-content">
+        <h1>Наше меню</h1>
+        <p>Найди свой любимый вкус кофе</p>
+    </div>
+</section>
+<section class="menu-section">
+    
+    <div class="categories">
+        <button class="filter-btn active" data-filter="all">Все меню</button>
+        <button class="filter-btn" data-filter="coffee">Кофе</button>
+        <button class="filter-btn" data-filter="tea">Чай</button>
+        <button class="filter-btn" data-filter="dessert">Десерты</button>
+    </div>
+
+    <div class="menu-container">
+
+        <!-- 1. Латте -->
+        <div class="menu-card" data-category="coffee">
+            <img src="images/latte.jpg" alt="Латте">
+            <h3>Латте</h3>
+            <p>Кофе с нежной молочной пенкой</p>
+            <span>400 ₸</span>
+            <button class="add-btn" data-name="Латте" data-price="400">Добавить</button>
+        </div>
+
+        <!-- 2. Американо -->
+        <div class="menu-card" data-category="coffee">
+            <img src="images/americano.jpg" alt="Американо">
+            <h3>Американо</h3>
+            <p>Классический крепкий кофе</p>
+            <span>900 ₸</span>
+            <button class="add-btn" data-name="Американо" data-price="900">Добавить</button>
+        </div>
+
+        <!-- 3. Капучино -->
+        <div class="menu-card" data-category="coffee">
+            <img src="images/cappuccino.jpg" alt="Капучино">
+            <h3>Капучино</h3>
+            <p>Эспрессо с молочной пенкой</p>
+            <span>1 200 ₸</span>
+            <button class="add-btn" data-name="Капучино" data-price="1200">Добавить</button>
+        </div>
+
+        <!-- 4. Чай -->
+        <div class="menu-card" data-category="tea">
+            <img src="images/tea.jpg" alt="Чай">
+            <h3>Чай с лимоном</h3>
+            <p>Черный чай с лимоном и мятой</p>
+            <span>800 ₸</span>
+            <button class="add-btn" data-name="Чай с лимоном" data-price="800">Добавить</button>
+        </div>
+
+        <!-- 5. Чизкейк -->
+        <div class="menu-card" data-category="dessert">
+            <img src="images/cake.jpg" alt="Чизкейк">
+            <h3>Ягодный чизкейк</h3>
+            <p>Нежный десерт с ягодами</p>
+            <span>1 600 ₸</span>
+            <button class="add-btn" data-name="Ягодный чизкейк" data-price="1600">Добавить</button>
+        </div>
+
+        <!-- 6. Круассан -->
+        <div class="menu-card" data-category="dessert">
+            <img src="images/croissant.jpg" alt="Круассан">
+            <h3>Круассан</h3>
+            <p>Свежая хрустящая выпечка</p>
+            <span>950 ₸</span>
+            <button class="add-btn" data-name="Круассан" data-price="950">Добавить</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="checkout-section">
+
+    <!-- КОРЗИНА -->
+    <div class="cart-section" id="cart">
+        <h2>Ваша корзина</h2>
+
+        <div id="cart-items">
+            <p>Корзина пока пустая</p>
+        </div>
+
+        <h3>Итого: <span id="total">0</span> ₸</h3>
+
+        <button id="clear-cart" class="clear-btn">
+            Очистить корзину
+        </button>
+    </div>
+
+    <!-- ОФОРМЛЕНИЕ ЗАКАЗА -->
+    <div class="order-form-section">
+        <h2>Оформление заказа</h2>
+        <p>Заполните данные для доставки</p>
+
+        <form id="order-form">
+
+            <label for="customer-name">Ваше имя</label>
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Введите имя"
+                required
+            >
+
+            <label for="customer-phone">Номер телефона</label>
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="+7 (___) ___-__-__"
+                required
+            >
+
+            <label for="customer-address">Адрес доставки</label>
+            <textarea
+                id="customer-address"
+                placeholder="Улица, дом, квартира"
+                required
+            ></textarea>
+
+            <button type="submit" class="order-btn">
+                Подтвердить заказ
+            </button>
+
+        </form>
+
+        <div id="order-message"></div>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>2026 Coffee-House. Все права защищены</p>
+</footer>
+</body>
+</html>
